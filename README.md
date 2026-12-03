@@ -70,6 +70,7 @@ Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) are th
 - [Relixir](https://www.relixir.ai/rex) - Generative Engine Optimization (GEO) monitoring paired with automated content generation and deployment.
 - [Scrunch AI](https://scrunch.com/) - AI search visibility monitoring, site optimization, and content delivery to AI agents.
 - [SE Ranking AI Visibility Tool](https://seranking.com/ai-visibility-tracker.html) - Brand mention and link tracking in AI answers, with competitor comparison.
+- [Search Visibility](https://github.com/shaul1991/search-visibility) - **Open source.** Checks robots.txt rules for AI crawlers and compares citations in saved AI answer samples.
 - [searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) - **Open source.** Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and SEO stack aimed at small teams.
 - [Semrush Enterprise](https://enterprise.semrush.com/) - Enterprise SEO and AI search platform.
 - [seoClarity](https://www.seoclarity.net/) - Unified SEO and Answer Engine Optimization (AEO) platform for enterprise teams.
