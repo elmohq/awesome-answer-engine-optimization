@@ -73,6 +73,7 @@ Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) are th
 - [searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) - **Open source.** Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and SEO stack aimed at small teams.
 - [Semrush Enterprise](https://enterprise.semrush.com/) - Enterprise SEO and AI search platform.
 - [seoClarity](https://www.seoclarity.net/) - Unified SEO and Answer Engine Optimization (AEO) platform for enterprise teams.
+- [SEOPulse](https://seopulse.io/) - AI visibility platform that tracks brand mentions, citations, and recommendations across ChatGPT, Gemini, Perplexity, Google AI Overviews, and Google AI Mode.
 - [Similarweb](https://www.similarweb.com/) - Digital market intelligence, including traffic measurement for AI assistant referrals.
 - [Superlines](https://superlines.io/) - AI search intelligence for brands and agencies.
 - [Trakkr](https://trakkr.ai/) - Citation, perception, and competitor tracking across ChatGPT, Claude, and Gemini.
