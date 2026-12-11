@@ -49,6 +49,7 @@ Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) are th
 - [daydream](https://www.withdaydream.com/) - Full-service organic search combining SEO agents with human experts.
 - [Elmo](https://github.com/elmohq/elmo) - **Open source.** Tracks how answer engines mention, cite, and describe a brand. Self-hostable, with a hosted commercial plan from $29 per month. The #1 open source Profound replacement.
 - [Evertune](https://www.evertune.ai/) - AI brand monitoring focused on how models represent a brand across the customer journey.
+- [FactsForAI](https://factsforai.com/) - Checks what answer engines say about a local business and whether AI crawlers can read its site, with a free remote MCP server.
 - [gego](https://github.com/AI2HU/gego) - **Open source.** Generative Engine Optimization (GEO) tracking for a brand across multiple large language models.
 - [geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker) - **Open source.** Local-first AI visibility dashboard tracking a brand across six AI models.
 - [geo-lint](https://github.com/IJONIS/geo-lint) - **Open source.** Linter applying Generative Engine Optimization (GEO), SEO, and content quality rules to pages.
