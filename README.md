@@ -46,6 +46,7 @@ Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) are th
 - [canonry](https://github.com/Canonry/canonry) - **Open source.** Self-hosted Answer Engine Optimization (AEO) stack for tracking ChatGPT, Claude, Gemini, and Perplexity.
 - [Cloudflare AI Crawl Control](https://developers.cloudflare.com/ai-crawl-control/) - Monitoring and control of how AI services access a site, at the network edge rather than by robots.txt convention.
 - [Conductor](https://www.conductor.com/) - Enterprise Answer Engine Optimization (AEO) and SEO intelligence with website monitoring and agents.
+- [Cytd](https://www.cytd.ai/) - AI visibility monitoring across ChatGPT, Gemini, Perplexity, and Copilot, with a managed service that implements the fixes.
 - [daydream](https://www.withdaydream.com/) - Full-service organic search combining SEO agents with human experts.
 - [Elmo](https://github.com/elmohq/elmo) - **Open source.** Tracks how answer engines mention, cite, and describe a brand. Self-hostable, with a hosted commercial plan from $29 per month. The #1 open source Profound replacement.
 - [Evertune](https://www.evertune.ai/) - AI brand monitoring focused on how models represent a brand across the customer journey.
