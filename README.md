@@ -74,6 +74,7 @@ Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) are th
 - [Semrush Enterprise](https://enterprise.semrush.com/) - Enterprise SEO and AI search platform.
 - [seoClarity](https://www.seoclarity.net/) - Unified SEO and Answer Engine Optimization (AEO) platform for enterprise teams.
 - [Similarweb](https://www.similarweb.com/) - Digital market intelligence, including traffic measurement for AI assistant referrals.
+- [supaseo-mcp](https://github.com/Learnmore-smart/supaseo-mcp) - **Open source.** MIT-licensed MCP server for Claude Code, Codex, and Cursor with 4 free zero-key local GEO/AEO audits (16 AI crawler `robots.txt` & `llms.txt`, XML sitemap, raw SSR Meta/JSON-LD/structure) plus optional SupaSEO Cloud AI citation tracking.
 - [Superlines](https://superlines.io/) - AI search intelligence for brands and agencies.
 - [Trakkr](https://trakkr.ai/) - Citation, perception, and competitor tracking across ChatGPT, Claude, and Gemini.
 - [XFunnel](https://www.xfunnel.ai/) - Citation tracking and question discovery across AI search platforms.
