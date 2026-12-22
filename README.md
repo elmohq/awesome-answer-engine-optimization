@@ -43,6 +43,7 @@ Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) are th
 - [Botify](https://www.botify.com/) - AI search optimization platform focused on large-site crawling and indexing.
 - [Brandlight](https://www.brandlight.ai/) - AI visibility platform aimed at enterprise brands.
 - [BrightEdge](https://www.brightedge.com/) - Enterprise SEO and AI search platform covering Google Search, AI Overviews, and ChatGPT.
+- [Broadcastwell](https://app.broadcastwell.com/why-broadcastwell) - AI visibility software that asks five AI engines the questions buyers ask, keeps each answer, and drafts a page for each question that leaves the company out.
 - [canonry](https://github.com/Canonry/canonry) - **Open source.** Self-hosted Answer Engine Optimization (AEO) stack for tracking ChatGPT, Claude, Gemini, and Perplexity.
 - [Cloudflare AI Crawl Control](https://developers.cloudflare.com/ai-crawl-control/) - Monitoring and control of how AI services access a site, at the network edge rather than by robots.txt convention.
 - [Conductor](https://www.conductor.com/) - Enterprise Answer Engine Optimization (AEO) and SEO intelligence with website monitoring and agents.
