@@ -36,6 +36,7 @@ Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) are th
 
 - [aeo-radar](https://github.com/hellowalt/aeo-radar) - **Open source.** Answer Engine Optimization monitor for tracking brand visibility across answer engines.
 - [Ahrefs Brand Radar](https://ahrefs.com/brand-radar) - AI visibility measurement across six AI tools, built on Ahrefs' search-backed prompt data.
+- [ai-visibility-audit](https://github.com/pixelforgehq/ai-visibility-audit) - Open source. Audits how visible a website is to AI answer engines (ChatGPT, Claude, Gemini, Perplexity): checks robots.txt, llms.txt, JSON-LD, freshness, and fact density, with English and Arabic reports and an MCP server.
 - [ansvisor](https://github.com/ansvisor/ansvisor) - **Open source.** Tracks citations, prompts, competitors, and content opportunities; self-hosted or managed.
 - [aperture](https://github.com/anyin-ai/aperture) - **Open source.** AI visibility monitoring and analytics for tracking how a brand appears in answer engines.
 - [AthenaHQ](https://athenahq.ai/) - Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform for commercial and enterprise brands.
