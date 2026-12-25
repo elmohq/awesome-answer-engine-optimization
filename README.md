@@ -54,6 +54,7 @@ Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) are th
 - [geo-lint](https://github.com/IJONIS/geo-lint) - **Open source.** Linter applying Generative Engine Optimization (GEO), SEO, and content quality rules to pages.
 - [geolook](https://github.com/aigclink/geolook) - **Open source.** End-to-end Generative Engine Optimization (GEO) implementation covering analysis, diagnosis, and strategy.
 - [GEORank](https://github.com/yaojingang/GEORank) - **Open source.** Generative Engine Optimization (GEO) ranking and optimization platform.
+- [Geordy](https://geordy.ai/) - Hosts clean, current copies of a site's pages for AI tools, shows which AI crawlers fetch those copies, and tracks which AI answers link to the site.
 - [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) - **Open source.** Brand and competitor benchmarking across multiple AI answer surfaces.
 - [Goodie](https://higoodie.com/) - AI search visibility and Answer Engine Optimization (AEO) platform for monitoring and optimizing brand presence.
 - [HubSpot AI Search Grader](https://www.hubspot.com/ai-search-grader) - Free one-time check of how ChatGPT, Perplexity, and Gemini describe a brand.
